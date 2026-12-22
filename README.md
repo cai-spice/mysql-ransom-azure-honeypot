@@ -132,7 +132,7 @@ MySQLAudit_CL
 
 <img src="divider.svg" alt="" width="100%">
 
-## Lessons learned
+## Lessons Learned
 
 1. **Alert on destructive database statements in near real time.** Detection speed, not prevention, was the biggest gap.
 2. **Never expose database or management ports.** Allow-list 3306, 3389 and 445, or use Azure Bastion with just-in-time access.
