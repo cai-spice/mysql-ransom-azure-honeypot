@@ -145,6 +145,6 @@ MySQLAudit_CL
 
 The host was isolated in Defender, the NSG was locked down, the `administrator` account was deleted and Guest disabled, remote MySQL logon was disabled with a strong `root` password, the firewall was re-enabled, a full antivirus scan was run, and `js_corp_fin` was restored from backup. The honeypot was then decommissioned.
 
-Full incident report: [IR-2026-1217-01](./Incident_Report.pdf)
+Full incident report: [IR-2026-1217-01](./IR-2026-1217-01.pdf)
 
 > *This was a controlled honeypot holding dummy data. Do not reproduce this configuration on any system holding real data.*
